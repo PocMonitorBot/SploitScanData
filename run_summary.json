@@ -5,18 +5,18 @@
   "updated": 7,
   "failed": 0,
   "monitor-poc": {
-    "timestamp": "2026-11-28T21:50:53.722886+00:00",
-    "changed_cves": 26,
-    "updated": 26,
+    "timestamp": "2026-11-29T03:08:44.652447+00:00",
+    "changed_cves": 7,
+    "updated": 7,
     "failed": 0,
     "github_search_cves": 0,
     "trigger_breakdown": {
-      "poc_monitor": 17,
+      "poc_monitor": 7,
       "exploitdb": 0,
       "nuclei": 0,
       "metasploit": 0,
       "cisa_kev": 0,
-      "packetstorm": 9,
+      "packetstorm": 0,
       "epss_spike": 0
     }
   },
