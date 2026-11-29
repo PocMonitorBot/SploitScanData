@@ -15541,7 +15541,7 @@
     "CVE-2025-26466",
     "CVE-2025-26794"
   ],
-  "last_updated": "2026-11-29T03:08:44.576147+00:00",
+  "last_updated": "2026-11-29T12:16:45.780961+00:00",
   "nuclei_commit_sha": "a92e46cdd7266dae0d06f66bf8709daf24dab3ba",
   "metasploit_commit_sha": "28c856ca21ac307a61589dae6a173dfc2003a235",
   "zeroday_commit_sha": "fd72a6f55a806b351291ff5b2508a1c2b331ef60",
