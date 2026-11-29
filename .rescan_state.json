@@ -287,9 +287,15 @@
     {
       "cve_id": "CVE-2026-5771",
       "first_seen": "2026-11-28T19:22:29.230750+00:00",
-      "scan_history": [],
-      "scan_count": 0,
-      "next_scan": "2026-11-28T20:22:29.230750+00:00",
+      "scan_history": [
+        {
+          "time": "2026-11-29T01:01:02.770097+00:00",
+          "result": "no_poc",
+          "scan_number": 1
+        }
+      ],
+      "scan_count": 1,
+      "next_scan": "2026-11-29T01:22:29.230750+00:00",
       "status": "active"
     },
     {
