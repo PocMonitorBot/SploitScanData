@@ -5,19 +5,19 @@
   "updated": 7,
   "failed": 0,
   "monitor-poc": {
-    "timestamp": "2026-11-30T14:06:49.246787+00:00",
-    "changed_cves": 44,
-    "updated": 44,
+    "timestamp": "2026-12-01T04:51:39.238798+00:00",
+    "changed_cves": 45,
+    "updated": 39,
     "failed": 0,
-    "github_search_cves": 8,
+    "github_search_cves": 2,
     "trigger_breakdown": {
-      "poc_monitor": 12,
+      "poc_monitor": 14,
       "exploitdb": 0,
-      "nuclei": 24,
-      "metasploit": 0,
-      "cisa_kev": 0,
-      "packetstorm": 0,
-      "epss_spike": 8
+      "nuclei": 2,
+      "metasploit": 2,
+      "cisa_kev": 2,
+      "packetstorm": 25,
+      "epss_spike": 0
     }
   },
   "monitor-cvelist": {
