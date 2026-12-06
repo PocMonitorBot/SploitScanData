@@ -221,10 +221,15 @@
           "time": "2026-12-04T22:57:35.950609+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-06T11:13:47.481859+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-06T08:33:03.485579+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-10T08:33:03.485579+00:00",
       "status": "active"
     },
     {
@@ -245,10 +250,15 @@
           "time": "2026-12-04T22:57:42.423172+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-06T11:13:49.392088+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-06T08:33:29.187608+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-10T08:33:29.187608+00:00",
       "status": "active"
     },
     {
@@ -269,10 +279,15 @@
           "time": "2026-12-04T22:57:44.480117+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-06T11:13:56.226964+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-06T08:33:33.743201+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-10T08:33:33.743201+00:00",
       "status": "active"
     },
     {
@@ -293,10 +308,15 @@
           "time": "2026-12-04T22:57:46.476913+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-06T11:13:58.103934+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-06T08:33:44.246839+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-10T08:33:44.246839+00:00",
       "status": "active"
     },
     {
@@ -317,10 +337,15 @@
           "time": "2026-12-04T22:57:54.546922+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-06T11:14:00.132838+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-06T08:33:48.737328+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-10T08:33:48.737328+00:00",
       "status": "active"
     },
     {
