@@ -282,10 +282,15 @@
           "time": "2026-12-10T11:02:20.367344+00:00",
           "result": "no_poc",
           "scan_number": 2
+        },
+        {
+          "time": "2026-12-11T04:09:26.521982+00:00",
+          "result": "no_poc",
+          "scan_number": 3
         }
       ],
-      "scan_count": 2,
-      "next_scan": "2026-12-10T07:23:51.149666+00:00",
+      "scan_count": 3,
+      "next_scan": "2026-12-12T07:23:51.149666+00:00",
       "status": "active"
     },
     {
@@ -296,10 +301,15 @@
           "time": "2026-12-10T11:02:21.899120+00:00",
           "result": "no_poc",
           "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T04:09:28.197718+00:00",
+          "result": "no_poc",
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T05:00:17.388792+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-10T23:00:17.388792+00:00",
       "status": "active"
     },
     {
@@ -310,10 +320,15 @@
           "time": "2026-12-10T11:02:22.965072+00:00",
           "result": "no_poc",
           "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T04:09:30.055805+00:00",
+          "result": "no_poc",
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T05:00:20.577932+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-10T23:00:20.577932+00:00",
       "status": "active"
     },
     {
@@ -324,10 +339,15 @@
           "time": "2026-12-10T11:02:24.265616+00:00",
           "result": "no_poc",
           "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T04:09:33.808992+00:00",
+          "result": "no_poc",
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T05:00:24.343733+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-10T23:00:24.343733+00:00",
       "status": "active"
     },
     {
@@ -338,10 +358,15 @@
           "time": "2026-12-10T11:02:26.228139+00:00",
           "result": "no_poc",
           "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T04:09:35.309201+00:00",
+          "result": "no_poc",
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T05:00:26.474864+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-10T23:00:26.474864+00:00",
       "status": "active"
     },
     {
@@ -352,10 +377,15 @@
           "time": "2026-12-10T11:02:27.254781+00:00",
           "result": "no_poc",
           "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T04:09:38.281843+00:00",
+          "result": "no_poc",
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T05:01:03.109993+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-10T23:01:03.109993+00:00",
       "status": "active"
     },
     {
@@ -366,10 +396,15 @@
           "time": "2026-12-10T11:02:28.710871+00:00",
           "result": "no_poc",
           "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T04:09:39.769910+00:00",
+          "result": "no_poc",
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T05:02:04.799851+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-10T23:02:04.799851+00:00",
       "status": "active"
     },
     {
@@ -380,10 +415,15 @@
           "time": "2026-12-10T11:02:29.879539+00:00",
           "result": "no_poc",
           "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T04:09:41.690280+00:00",
+          "result": "no_poc",
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T05:03:05.876673+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-10T23:03:05.876673+00:00",
       "status": "active"
     },
     {
@@ -394,10 +434,15 @@
           "time": "2026-12-10T11:02:30.937700+00:00",
           "result": "no_poc",
           "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T04:09:43.041121+00:00",
+          "result": "no_poc",
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T05:04:06.584695+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-10T23:04:06.584695+00:00",
       "status": "active"
     },
     {
@@ -408,10 +453,15 @@
           "time": "2026-12-10T11:02:31.993524+00:00",
           "result": "no_poc",
           "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T04:09:44.321655+00:00",
+          "result": "no_poc",
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T05:05:07.549168+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-10T23:05:07.549168+00:00",
       "status": "active"
     },
     {
@@ -422,24 +472,15 @@
           "time": "2026-12-10T11:02:33.620355+00:00",
           "result": "no_poc",
           "scan_number": 1
-        }
-      ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T05:05:11.434884+00:00",
-      "status": "active"
-    },
-    {
-      "cve_id": "CVE-2026-0342",
-      "first_seen": "2026-12-09T23:05:14.654724+00:00",
-      "scan_history": [
+        },
         {
-          "time": "2026-12-10T11:02:35.324676+00:00",
+          "time": "2026-12-11T04:09:46.469657+00:00",
           "result": "no_poc",
-          "scan_number": 1
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T05:05:14.654724+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-10T23:05:11.434884+00:00",
       "status": "active"
     },
     {
@@ -450,10 +491,15 @@
           "time": "2026-12-10T11:02:36.843495+00:00",
           "result": "no_poc",
           "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T04:09:48.236330+00:00",
+          "result": "no_poc",
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T05:05:17.819855+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-10T23:05:17.819855+00:00",
       "status": "active"
     },
     {
@@ -464,35 +510,85 @@
           "time": "2026-12-10T11:02:42.314105+00:00",
           "result": "no_poc",
           "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T04:09:53.988873+00:00",
+          "result": "no_poc",
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T05:05:26.201135+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-10T23:05:26.201135+00:00",
       "status": "active"
     },
     {
       "cve_id": "CVE-2026-2574",
       "first_seen": "2026-12-10T11:02:46.401294+00:00",
-      "scan_history": [],
-      "scan_count": 0,
-      "next_scan": "2026-12-10T12:02:46.401294+00:00",
+      "scan_history": [
+        {
+          "time": "2026-12-11T04:09:55.417400+00:00",
+          "result": "no_poc",
+          "scan_number": 1
+        }
+      ],
+      "scan_count": 1,
+      "next_scan": "2026-12-10T17:02:46.401294+00:00",
       "status": "active"
     },
     {
       "cve_id": "CVE-2026-5117",
       "first_seen": "2026-12-10T11:02:51.024029+00:00",
-      "scan_history": [],
-      "scan_count": 0,
-      "next_scan": "2026-12-10T12:02:51.024029+00:00",
+      "scan_history": [
+        {
+          "time": "2026-12-11T04:09:57.701180+00:00",
+          "result": "no_poc",
+          "scan_number": 1
+        }
+      ],
+      "scan_count": 1,
+      "next_scan": "2026-12-10T17:02:51.024029+00:00",
       "status": "active"
     },
     {
       "cve_id": "CVE-2026-6894",
       "first_seen": "2026-12-10T11:02:56.972980+00:00",
+      "scan_history": [
+        {
+          "time": "2026-12-11T04:09:59.304203+00:00",
+          "result": "no_poc",
+          "scan_number": 1
+        }
+      ],
+      "scan_count": 1,
+      "next_scan": "2026-12-10T17:02:56.972980+00:00",
+      "status": "active"
+    },
+    {
+      "cve_id": "CVE-2026-1052",
+      "first_seen": "2026-12-11T04:09:52.499384+00:00",
       "scan_history": [],
       "scan_count": 0,
-      "next_scan": "2026-12-10T12:02:56.972980+00:00",
+      "next_scan": "2026-12-11T05:09:52.499384+00:00",
       "status": "active"
+    },
+    {
+      "cve_id": "CVE-2026-0342",
+      "first_seen": "2026-12-09T23:05:14.654724+00:00",
+      "scan_history": [
+        {
+          "time": "2026-12-10T11:02:35.324676+00:00",
+          "result": "no_poc",
+          "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T04:09:47.109641+00:00",
+          "result": "has_poc",
+          "scan_number": 2
+        }
+      ],
+      "scan_count": 2,
+      "next_scan": null,
+      "status": "completed"
     },
     {
       "cve_id": "CVE-2023-7341",
