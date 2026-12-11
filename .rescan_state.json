@@ -1,35 +1,6 @@
 {
   "rescan_queue": [
     {
-      "cve_id": "CVE-2026-5095",
-      "first_seen": "2026-12-04T06:59:28.860126+00:00",
-      "scan_history": [
-        {
-          "time": "2026-12-04T15:35:49.884458+00:00",
-          "result": "no_poc",
-          "scan_number": 1
-        },
-        {
-          "time": "2026-12-04T22:57:52.785540+00:00",
-          "result": "no_poc",
-          "scan_number": 2
-        },
-        {
-          "time": "2026-12-05T12:59:42.446806+00:00",
-          "result": "no_poc",
-          "scan_number": 3
-        },
-        {
-          "time": "2026-12-07T10:49:09.543924+00:00",
-          "result": "no_poc",
-          "scan_number": 4
-        }
-      ],
-      "scan_count": 4,
-      "next_scan": "2026-12-11T06:59:28.860126+00:00",
-      "status": "active"
-    },
-    {
       "cve_id": "CVE-2026-8277",
       "first_seen": "2026-12-08T11:33:01.500942+00:00",
       "scan_history": [
@@ -47,10 +18,15 @@
           "time": "2026-12-09T23:05:35.666379+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-11T21:39:08.590830+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-11T11:33:01.500942+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-15T11:33:01.500942+00:00",
       "status": "active"
     },
     {
@@ -71,10 +47,15 @@
           "time": "2026-12-09T23:05:37.654456+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-11T21:39:09.674062+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-11T11:33:05.014513+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-15T11:33:05.014513+00:00",
       "status": "active"
     },
     {
@@ -95,10 +76,15 @@
           "time": "2026-12-09T23:05:38.826174+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-11T21:39:10.748106+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-11T11:33:08.107986+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-15T11:33:08.107986+00:00",
       "status": "active"
     },
     {
@@ -119,10 +105,15 @@
           "time": "2026-12-09T23:05:41.361398+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-11T21:39:11.924198+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-11T11:33:13.609200+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-15T11:33:13.609200+00:00",
       "status": "active"
     },
     {
@@ -306,10 +297,15 @@
           "time": "2026-12-11T04:09:28.197718+00:00",
           "result": "no_poc",
           "scan_number": 2
+        },
+        {
+          "time": "2026-12-11T21:38:39.707068+00:00",
+          "result": "no_poc",
+          "scan_number": 3
         }
       ],
-      "scan_count": 2,
-      "next_scan": "2026-12-10T23:00:17.388792+00:00",
+      "scan_count": 3,
+      "next_scan": "2026-12-12T23:00:17.388792+00:00",
       "status": "active"
     },
     {
@@ -325,10 +321,15 @@
           "time": "2026-12-11T04:09:30.055805+00:00",
           "result": "no_poc",
           "scan_number": 2
+        },
+        {
+          "time": "2026-12-11T21:38:40.720126+00:00",
+          "result": "no_poc",
+          "scan_number": 3
         }
       ],
-      "scan_count": 2,
-      "next_scan": "2026-12-10T23:00:20.577932+00:00",
+      "scan_count": 3,
+      "next_scan": "2026-12-12T23:00:20.577932+00:00",
       "status": "active"
     },
     {
@@ -344,10 +345,15 @@
           "time": "2026-12-11T04:09:33.808992+00:00",
           "result": "no_poc",
           "scan_number": 2
+        },
+        {
+          "time": "2026-12-11T21:38:41.717593+00:00",
+          "result": "no_poc",
+          "scan_number": 3
         }
       ],
-      "scan_count": 2,
-      "next_scan": "2026-12-10T23:00:24.343733+00:00",
+      "scan_count": 3,
+      "next_scan": "2026-12-12T23:00:24.343733+00:00",
       "status": "active"
     },
     {
@@ -363,10 +369,15 @@
           "time": "2026-12-11T04:09:35.309201+00:00",
           "result": "no_poc",
           "scan_number": 2
+        },
+        {
+          "time": "2026-12-11T21:38:42.753140+00:00",
+          "result": "no_poc",
+          "scan_number": 3
         }
       ],
-      "scan_count": 2,
-      "next_scan": "2026-12-10T23:00:26.474864+00:00",
+      "scan_count": 3,
+      "next_scan": "2026-12-12T23:00:26.474864+00:00",
       "status": "active"
     },
     {
@@ -382,10 +393,15 @@
           "time": "2026-12-11T04:09:38.281843+00:00",
           "result": "no_poc",
           "scan_number": 2
+        },
+        {
+          "time": "2026-12-11T21:38:44.066768+00:00",
+          "result": "no_poc",
+          "scan_number": 3
         }
       ],
-      "scan_count": 2,
-      "next_scan": "2026-12-10T23:01:03.109993+00:00",
+      "scan_count": 3,
+      "next_scan": "2026-12-12T23:01:03.109993+00:00",
       "status": "active"
     },
     {
@@ -401,10 +417,15 @@
           "time": "2026-12-11T04:09:39.769910+00:00",
           "result": "no_poc",
           "scan_number": 2
+        },
+        {
+          "time": "2026-12-11T21:38:45.006722+00:00",
+          "result": "no_poc",
+          "scan_number": 3
         }
       ],
-      "scan_count": 2,
-      "next_scan": "2026-12-10T23:02:04.799851+00:00",
+      "scan_count": 3,
+      "next_scan": "2026-12-12T23:02:04.799851+00:00",
       "status": "active"
     },
     {
@@ -420,10 +441,15 @@
           "time": "2026-12-11T04:09:41.690280+00:00",
           "result": "no_poc",
           "scan_number": 2
+        },
+        {
+          "time": "2026-12-11T21:38:46.010731+00:00",
+          "result": "no_poc",
+          "scan_number": 3
         }
       ],
-      "scan_count": 2,
-      "next_scan": "2026-12-10T23:03:05.876673+00:00",
+      "scan_count": 3,
+      "next_scan": "2026-12-12T23:03:05.876673+00:00",
       "status": "active"
     },
     {
@@ -439,10 +465,15 @@
           "time": "2026-12-11T04:09:43.041121+00:00",
           "result": "no_poc",
           "scan_number": 2
+        },
+        {
+          "time": "2026-12-11T21:38:47.015176+00:00",
+          "result": "no_poc",
+          "scan_number": 3
         }
       ],
-      "scan_count": 2,
-      "next_scan": "2026-12-10T23:04:06.584695+00:00",
+      "scan_count": 3,
+      "next_scan": "2026-12-12T23:04:06.584695+00:00",
       "status": "active"
     },
     {
@@ -458,10 +489,15 @@
           "time": "2026-12-11T04:09:44.321655+00:00",
           "result": "no_poc",
           "scan_number": 2
+        },
+        {
+          "time": "2026-12-11T21:38:48.014268+00:00",
+          "result": "no_poc",
+          "scan_number": 3
         }
       ],
-      "scan_count": 2,
-      "next_scan": "2026-12-10T23:05:07.549168+00:00",
+      "scan_count": 3,
+      "next_scan": "2026-12-12T23:05:07.549168+00:00",
       "status": "active"
     },
     {
@@ -477,10 +513,15 @@
           "time": "2026-12-11T04:09:46.469657+00:00",
           "result": "no_poc",
           "scan_number": 2
+        },
+        {
+          "time": "2026-12-11T21:38:49.013387+00:00",
+          "result": "no_poc",
+          "scan_number": 3
         }
       ],
-      "scan_count": 2,
-      "next_scan": "2026-12-10T23:05:11.434884+00:00",
+      "scan_count": 3,
+      "next_scan": "2026-12-12T23:05:11.434884+00:00",
       "status": "active"
     },
     {
@@ -496,10 +537,15 @@
           "time": "2026-12-11T04:09:48.236330+00:00",
           "result": "no_poc",
           "scan_number": 2
+        },
+        {
+          "time": "2026-12-11T21:38:51.807291+00:00",
+          "result": "no_poc",
+          "scan_number": 3
         }
       ],
-      "scan_count": 2,
-      "next_scan": "2026-12-10T23:05:17.819855+00:00",
+      "scan_count": 3,
+      "next_scan": "2026-12-12T23:05:17.819855+00:00",
       "status": "active"
     },
     {
@@ -515,10 +561,15 @@
           "time": "2026-12-11T04:09:53.988873+00:00",
           "result": "no_poc",
           "scan_number": 2
+        },
+        {
+          "time": "2026-12-11T21:38:54.121211+00:00",
+          "result": "no_poc",
+          "scan_number": 3
         }
       ],
-      "scan_count": 2,
-      "next_scan": "2026-12-10T23:05:26.201135+00:00",
+      "scan_count": 3,
+      "next_scan": "2026-12-12T23:05:26.201135+00:00",
       "status": "active"
     },
     {
@@ -529,10 +580,15 @@
           "time": "2026-12-11T04:09:55.417400+00:00",
           "result": "no_poc",
           "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T21:38:56.551171+00:00",
+          "result": "no_poc",
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T17:02:46.401294+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-11T11:02:46.401294+00:00",
       "status": "active"
     },
     {
@@ -543,10 +599,15 @@
           "time": "2026-12-11T04:09:57.701180+00:00",
           "result": "no_poc",
           "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T21:39:02.286431+00:00",
+          "result": "no_poc",
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T17:02:51.024029+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-11T11:02:51.024029+00:00",
       "status": "active"
     },
     {
@@ -557,19 +618,72 @@
           "time": "2026-12-11T04:09:59.304203+00:00",
           "result": "no_poc",
           "scan_number": 1
+        },
+        {
+          "time": "2026-12-11T21:39:05.399928+00:00",
+          "result": "no_poc",
+          "scan_number": 2
         }
       ],
-      "scan_count": 1,
-      "next_scan": "2026-12-10T17:02:56.972980+00:00",
+      "scan_count": 2,
+      "next_scan": "2026-12-11T11:02:56.972980+00:00",
       "status": "active"
     },
     {
       "cve_id": "CVE-2026-1052",
       "first_seen": "2026-12-11T04:09:52.499384+00:00",
+      "scan_history": [
+        {
+          "time": "2026-12-11T21:38:52.812834+00:00",
+          "result": "no_poc",
+          "scan_number": 1
+        }
+      ],
+      "scan_count": 1,
+      "next_scan": "2026-12-11T10:09:52.499384+00:00",
+      "status": "active"
+    },
+    {
+      "cve_id": "CVE-2026-3420",
+      "first_seen": "2026-12-11T21:38:59.986514+00:00",
       "scan_history": [],
       "scan_count": 0,
-      "next_scan": "2026-12-11T05:09:52.499384+00:00",
+      "next_scan": "2026-12-11T22:38:59.986514+00:00",
       "status": "active"
+    },
+    {
+      "cve_id": "CVE-2026-5095",
+      "first_seen": "2026-12-04T06:59:28.860126+00:00",
+      "scan_history": [
+        {
+          "time": "2026-12-04T15:35:49.884458+00:00",
+          "result": "no_poc",
+          "scan_number": 1
+        },
+        {
+          "time": "2026-12-04T22:57:52.785540+00:00",
+          "result": "no_poc",
+          "scan_number": 2
+        },
+        {
+          "time": "2026-12-05T12:59:42.446806+00:00",
+          "result": "no_poc",
+          "scan_number": 3
+        },
+        {
+          "time": "2026-12-07T10:49:09.543924+00:00",
+          "result": "no_poc",
+          "scan_number": 4
+        },
+        {
+          "time": "2026-12-11T21:39:01.349382+00:00",
+          "result": "no_poc",
+          "scan_number": 5
+        }
+      ],
+      "scan_count": 5,
+      "next_scan": null,
+      "status": "graduated"
     },
     {
       "cve_id": "CVE-2026-0342",
