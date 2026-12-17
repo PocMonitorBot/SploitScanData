@@ -403,10 +403,16 @@
     {
       "cve_id": "CVE-2024-8928",
       "first_seen": "2026-12-17T15:33:39.861570+00:00",
-      "scan_history": [],
-      "scan_count": 0,
-      "next_scan": "2026-12-17T16:33:39.861570+00:00",
-      "status": "active"
+      "scan_history": [
+        {
+          "time": "2026-12-17T20:12:00.253532+00:00",
+          "result": "has_poc",
+          "scan_number": 1
+        }
+      ],
+      "scan_count": 1,
+      "next_scan": null,
+      "status": "completed"
     },
     {
       "cve_id": "CVE-2026-2574",
