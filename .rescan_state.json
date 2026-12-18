@@ -221,10 +221,15 @@
           "time": "2026-12-16T21:35:50.283318+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-18T10:57:50.188336+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-18T05:56:35.762393+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-22T05:56:35.762393+00:00",
       "status": "active"
     },
     {
@@ -245,10 +250,15 @@
           "time": "2026-12-16T21:35:51.679431+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-18T10:57:51.591545+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-18T05:56:38.360136+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-22T05:56:38.360136+00:00",
       "status": "active"
     },
     {
@@ -269,10 +279,15 @@
           "time": "2026-12-16T21:35:58.099284+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-18T10:57:52.870067+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-18T05:56:43.188535+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-22T05:56:43.188535+00:00",
       "status": "active"
     },
     {
@@ -374,9 +389,23 @@
     {
       "cve_id": "CVE-2026-2989",
       "first_seen": "2026-12-18T04:39:53.262333+00:00",
+      "scan_history": [
+        {
+          "time": "2026-12-18T10:57:45.374750+00:00",
+          "result": "no_poc",
+          "scan_number": 1
+        }
+      ],
+      "scan_count": 1,
+      "next_scan": "2026-12-18T10:39:53.262333+00:00",
+      "status": "active"
+    },
+    {
+      "cve_id": "CVE-2026-3365",
+      "first_seen": "2026-12-18T10:57:49.083549+00:00",
       "scan_history": [],
       "scan_count": 0,
-      "next_scan": "2026-12-18T05:39:53.262333+00:00",
+      "next_scan": "2026-12-18T11:57:49.083549+00:00",
       "status": "active"
     },
     {
