@@ -279,10 +279,15 @@
           "time": "2026-12-17T02:03:43.549124+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-19T04:20:32.654238+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-19T01:48:24.923826+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-23T01:48:24.923826+00:00",
       "status": "active"
     },
     {
@@ -303,10 +308,15 @@
           "time": "2026-12-17T02:03:44.940104+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-19T04:20:34.399829+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-19T01:48:29.123102+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-23T01:48:29.123102+00:00",
       "status": "active"
     },
     {
@@ -327,10 +337,15 @@
           "time": "2026-12-17T02:03:46.553710+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-19T04:20:35.954615+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-19T01:48:40.705262+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-23T01:48:40.705262+00:00",
       "status": "active"
     },
     {
@@ -351,10 +366,15 @@
           "time": "2026-12-17T02:03:47.723475+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-19T04:20:37.284738+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-19T01:48:50.529205+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-23T01:48:50.529205+00:00",
       "status": "active"
     },
     {
