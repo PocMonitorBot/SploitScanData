@@ -21,13 +21,13 @@
     }
   },
   "monitor-cvelist": {
-    "timestamp": "2026-12-19T15:44:22.935319+00:00",
+    "timestamp": "2026-12-19T19:29:45.397388+00:00",
     "new_cves": 0,
     "modified_refreshed": 0,
-    "rescanned": 7,
+    "rescanned": 2,
     "processed": 0,
-    "skipped": 7,
+    "skipped": 2,
     "failed": 0,
-    "last_commit": "abf19b33f8fcf789c469c1790f8d25c26fa74d16"
+    "last_commit": "e76d67a180851fccde90b911ccdcc4a7a9b56bea"
   }
 }
