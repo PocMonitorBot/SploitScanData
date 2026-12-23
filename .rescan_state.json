@@ -260,6 +260,14 @@
       "status": "active"
     },
     {
+      "cve_id": "CVE-2023-3630",
+      "first_seen": "2026-12-23T08:05:13.591086+00:00",
+      "scan_history": [],
+      "scan_count": 0,
+      "next_scan": "2026-12-23T09:05:13.591086+00:00",
+      "status": "active"
+    },
+    {
       "cve_id": "CVE-2026-3127",
       "first_seen": "2026-12-16T01:48:24.923826+00:00",
       "scan_history": [
