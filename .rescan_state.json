@@ -417,9 +417,15 @@
     {
       "cve_id": "CVE-2021-4483",
       "first_seen": "2026-12-24T21:48:20.644623+00:00",
-      "scan_history": [],
-      "scan_count": 0,
-      "next_scan": "2026-12-24T22:48:20.644623+00:00",
+      "scan_history": [
+        {
+          "time": "2026-12-25T02:02:48.828773+00:00",
+          "result": "no_poc",
+          "scan_number": 1
+        }
+      ],
+      "scan_count": 1,
+      "next_scan": "2026-12-25T03:48:20.644623+00:00",
       "status": "active"
     },
     {
