@@ -221,10 +221,15 @@
           "time": "2026-12-24T09:41:56.637480+00:00",
           "result": "no_poc",
           "scan_number": 3
+        },
+        {
+          "time": "2026-12-26T14:41:53.757564+00:00",
+          "result": "no_poc",
+          "scan_number": 4
         }
       ],
-      "scan_count": 3,
-      "next_scan": "2026-12-26T08:05:13.591086+00:00",
+      "scan_count": 4,
+      "next_scan": "2026-12-30T08:05:13.591086+00:00",
       "status": "active"
     },
     {
