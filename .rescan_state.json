@@ -1,35 +1,6 @@
 {
   "rescan_queue": [
     {
-      "cve_id": "CVE-2023-3630",
-      "first_seen": "2026-12-23T08:05:13.591086+00:00",
-      "scan_history": [
-        {
-          "time": "2026-12-23T16:10:27.474867+00:00",
-          "result": "no_poc",
-          "scan_number": 1
-        },
-        {
-          "time": "2026-12-23T21:46:34.311424+00:00",
-          "result": "no_poc",
-          "scan_number": 2
-        },
-        {
-          "time": "2026-12-24T09:41:56.637480+00:00",
-          "result": "no_poc",
-          "scan_number": 3
-        },
-        {
-          "time": "2026-12-26T14:41:53.757564+00:00",
-          "result": "no_poc",
-          "scan_number": 4
-        }
-      ],
-      "scan_count": 4,
-      "next_scan": "2026-12-30T08:05:13.591086+00:00",
-      "status": "active"
-    },
-    {
       "cve_id": "CVE-2026-8150",
       "first_seen": "2026-12-23T16:10:33.264033+00:00",
       "scan_history": [
@@ -173,6 +144,40 @@
       "scan_count": 4,
       "next_scan": "2026-12-31T21:48:20.644623+00:00",
       "status": "active"
+    },
+    {
+      "cve_id": "CVE-2023-3630",
+      "first_seen": "2026-12-23T08:05:13.591086+00:00",
+      "scan_history": [
+        {
+          "time": "2026-12-23T16:10:27.474867+00:00",
+          "result": "no_poc",
+          "scan_number": 1
+        },
+        {
+          "time": "2026-12-23T21:46:34.311424+00:00",
+          "result": "no_poc",
+          "scan_number": 2
+        },
+        {
+          "time": "2026-12-24T09:41:56.637480+00:00",
+          "result": "no_poc",
+          "scan_number": 3
+        },
+        {
+          "time": "2026-12-26T14:41:53.757564+00:00",
+          "result": "no_poc",
+          "scan_number": 4
+        },
+        {
+          "time": "2026-12-30T15:43:24.002169+00:00",
+          "result": "no_poc",
+          "scan_number": 5
+        }
+      ],
+      "scan_count": 5,
+      "next_scan": null,
+      "status": "graduated"
     },
     {
       "cve_id": "CVE-2026-1113",
