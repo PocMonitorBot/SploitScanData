@@ -32,9 +32,15 @@
     {
       "cve_id": "CVE-2026-0479",
       "first_seen": "2026-12-31T02:07:33.627129+00:00",
-      "scan_history": [],
-      "scan_count": 0,
-      "next_scan": "2026-12-31T03:07:33.627129+00:00",
+      "scan_history": [
+        {
+          "time": "2026-12-31T10:02:39.903346+00:00",
+          "result": "no_poc",
+          "scan_number": 1
+        }
+      ],
+      "scan_count": 1,
+      "next_scan": "2026-12-31T08:07:33.627129+00:00",
       "status": "active"
     },
     {
