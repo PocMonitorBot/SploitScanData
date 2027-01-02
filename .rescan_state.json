@@ -27,18 +27,30 @@
     {
       "cve_id": "CVE-2027-1983",
       "first_seen": "2027-01-01T19:32:48.692372+00:00",
-      "scan_history": [],
-      "scan_count": 0,
-      "next_scan": "2027-01-01T20:32:48.692372+00:00",
-      "status": "active"
+      "scan_history": [
+        {
+          "time": "2027-01-02T01:03:24.215228+00:00",
+          "result": "has_poc",
+          "scan_number": 1
+        }
+      ],
+      "scan_count": 1,
+      "next_scan": null,
+      "status": "completed"
     },
     {
       "cve_id": "CVE-2027-1984",
       "first_seen": "2027-01-01T19:32:51.887940+00:00",
-      "scan_history": [],
-      "scan_count": 0,
-      "next_scan": "2027-01-01T20:32:51.887940+00:00",
-      "status": "active"
+      "scan_history": [
+        {
+          "time": "2027-01-02T01:03:25.768907+00:00",
+          "result": "has_poc",
+          "scan_number": 1
+        }
+      ],
+      "scan_count": 1,
+      "next_scan": null,
+      "status": "completed"
     },
     {
       "cve_id": "CVE-2027-1972",
